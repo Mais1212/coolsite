@@ -1,0 +1,25 @@
+<html>
+<head>
+    <title>Крутой сайт</title>
+</head>
+<body>
+    <img src="imgs/gif.gif" style="position: fixed; opacity: 70%; top: 90%; right: 10px; width: 100px; height: auto;">
+
+    <audio id="myAudio" src="truba-upala.mp3" preload="auto"></audio>
+        <button onclick="playSound()">Кнопка воспроизведения звука</button>
+        <script>
+            function playSound() {
+                const audio = document.getElementById('myAudio');
+                audio.currentTime = 0; 
+                audio.play();
+            }
+        </script>
+
+    Авторизация 
+    Чат
+    Соцсети
+    Пригласить друзей
+    <br>
+    Язык: русский
+</body>
+</html>
